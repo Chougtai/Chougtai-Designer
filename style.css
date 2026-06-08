@@ -1,0 +1,482 @@
+:root {
+  --bg: #fff9f8;
+  --white: #ffffff;
+  --black: #2f2530;
+  --beige: #ecd9c6;
+  --beige-dark: #c8a97b;
+  --pink-soft: #f8dce7;
+  --gold: #c49b5a;
+  --text-muted: #6a5666;
+  --shadow: 0 14px 30px rgba(141, 107, 123, 0.14);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--black);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+/* NAVBAR WRAP (Minimalist & Sticky) */
+.navbar-wrap {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.navbar {
+  min-height: 70px; /* Thora chota aur sleek header */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem;
+  font-weight: 600; /* Kam weight se zyada professional lagta hai */
+  color: var(--black);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--beige-dark);
+  font-style: italic;
+  font-family: "Cormorant Garamond", serif;
+  text-transform: lowercase;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--black);
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: var(--beige-dark);
+}
+
+.hero {
+  min-height: calc(100vh - 76px);
+  position: relative;
+  display: grid;
+  place-items: center;
+  background-image: url("https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(73, 38, 57, 0.66), rgba(143, 107, 123, 0.3));
+}
+
+.hero-content {
+  position: relative;
+  color: var(--white);
+  max-width: 680px;
+  padding: 3rem 0;
+}
+
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.78rem;
+  color: var(--beige);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1,
+.section-head h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.05;
+}
+
+.hero-text {
+  margin: 1rem 0 2rem;
+  color: #f2f2f2;
+  max-width: 60ch;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--black);
+  padding: 0.9rem 1.8rem;
+}
+
+.btn-primary:hover {
+  background: #b48944;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid rgba(196, 155, 90, 0.45);
+  color: var(--black);
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  border-color: var(--gold);
+  background: #fff4eb;
+}
+
+.filter-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.6rem;
+}
+
+.filter-btn {
+  border: 1px solid #e7c8d5;
+  background: #fff;
+  color: #7e5b73;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--pink-soft);
+  border-color: #ddb0c5;
+  color: #5d3c50;
+}
+
+.products-page {
+  padding: 3.5rem 0 4rem;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-head p {
+  color: var(--text-muted);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.product-card {
+  background: var(--white);
+  border: 1px solid #f1dce5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: top; /* Agar suit lamba ho toh oopar ka hissa (gala/embroidery) pehle dikhayega */
+    border-bottom: 1px solid #eee;
+
+}
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.product-image-link {
+  display: block;
+}
+
+.product-content {
+  padding: 1rem 1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.product-content h3 {
+  font-size: 1rem;
+  min-height: 3.1rem;
+}
+
+.product-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-title-link:hover {
+  color: var(--beige-dark);
+}
+
+.price {
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.category-tag {
+  color: #8c6380;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.btn-wa {
+  background: #2e2030;
+  color: var(--white);
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+}
+
+.btn-wa:hover {
+  background: #2d2d2d;
+}
+
+.site-footer {
+  padding: 1.5rem 0;
+  background: #2b1f2c;
+  color: #f4e9f1;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.detail-card {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.detail-image-wrap img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.detail-content {
+  padding: 2rem;
+}
+
+.detail-price {
+  margin: 0.8rem 0;
+  font-size: 1.3rem;
+}
+
+.detail-description {
+  color: var(--text-muted);
+  margin-bottom: 1.1rem;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.admin-wrap form {
+  display: grid;
+  gap: 1rem;
+}
+
+.admin-card {
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow);
+  border-radius: 14px;
+  padding: 1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.admin-card h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.35rem;
+}
+
+.admin-card label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 0.3rem;
+}
+
+.admin-card input,
+.admin-card textarea,
+.admin-card select,
+.auth-form input {
+  width: 100%;
+  border: 1px solid #e6ccda;
+  border-radius: 10px;
+  padding: 0.68rem 0.78rem;
+  font: inherit;
+  background: #fffdfd;
+}
+
+.admin-card textarea {
+  resize: vertical;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.notice {
+  background: #fdf0f7;
+  border: 1px solid #f0c6dc;
+  color: #6b4258;
+  border-radius: 10px;
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.notice.error {
+  background: #ffe9ec;
+  border-color: #f0b7be;
+  color: #7c3037;
+}
+
+.auth-wrap {
+  display: grid;
+  place-items: center;
+}
+
+.auth-card {
+  width: min(480px, 95%);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  border: 1px solid #f0d8e4;
+  padding: 1.4rem;
+}
+
+.auth-form {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.7rem;
+}
+
+.admin-list h3 {
+  margin: 1.2rem 0 0.8rem;
+}
+
+.floating-wa {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.74rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+  z-index: 200;
+}
+
+.floating-wa:hover {
+  background: #1ebc58;
+}
+
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .detail-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    min-height: auto;
+    padding: 0.9rem 0;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 0.95rem;
+  }
+
+  .hero {
+    min-height: 72vh;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .floating-wa {
+    right: 14px;
+    bottom: 14px;
+    width: 58px;
+    height: 58px;
+  }
+}
+
+@media (max-width: 520px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    padding: 2.2rem 0;
+  }
+}

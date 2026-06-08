@@ -1,0 +1,90 @@
+[
+    {
+        "id": "rose-embroidered-bridal-suit",
+        "name": "Rose Embroidered Bridal Suit",
+        "price": "269",
+        "category": "Embroidery Suit",
+        "image": "public/images/rose.jpg",
+        "description": "Soft rose tone embroidery suit with fine threadwork for premium festive looks."
+    },
+    {
+        "id": "ivory-gold-embroidered-suit",
+        "name": "Ivory Gold Embroidered Suit",
+        "price": "289",
+        "category": "Embroidery Suit",
+        "image": "https://images.unsplash.com/photo-1612423284934-2850a4ea6b0f?auto=format&fit=crop&w=900&q=80",
+        "description": "Elegant ivory base with luxury gold motifs and graceful traditional finishing."
+    },
+    {
+        "id": "blush-floral-printed-suit",
+        "name": "Blush Floral Printed Suit",
+        "price": "159",
+        "category": "Printed Suit",
+        "image": "https://images.unsplash.com/photo-1506629905607-0f73b8e3b8f3?auto=format&fit=crop&w=900&q=80",
+        "description": "Light pink printed suit with delicate floral accents for day events."
+    },
+    {
+        "id": "beige-meadow-printed-suit",
+        "name": "Beige Meadow Printed Suit",
+        "price": "149",
+        "category": "Printed Suit",
+        "image": "https://images.unsplash.com/photo-1544967082-df53ea67a202?auto=format&fit=crop&w=900&q=80",
+        "description": "Comfort-fit beige printed outfit with soft textures and premium finishing."
+    },
+    {
+        "id": "pearl-embroidered-formal-suit",
+        "name": "Pearl Embroidered Formal Suit",
+        "price": "309",
+        "category": "Embroidery Suit",
+        "image": "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=900&q=80",
+        "description": "Premium pearl embroidery and rich fabric, crafted for elegant evening wear."
+    },
+    {
+        "id": "pastel-garden-printed-suit",
+        "name": "Pastel Garden Printed Suit",
+        "price": "169",
+        "category": "Printed Suit",
+        "image": "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=900&q=80",
+        "description": "Fresh pastel palette with garden-inspired print for everyday luxury."
+    },
+    {
+        "id": "champagne-zari-embroidered-suit",
+        "name": "Champagne Zari Embroidered Suit",
+        "price": "339",
+        "category": "Embroidery Suit",
+        "image": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?auto=format&fit=crop&w=900&q=80",
+        "description": "Detailed zari embroidery on champagne fabric for a graceful premium look."
+    },
+    {
+        "id": "pink-luxe-printed-suit",
+        "name": "Pink Luxe Printed Suit",
+        "price": "179",
+        "category": "Printed Suit",
+        "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80",
+        "description": "Modern printed design in soft pink tones for a chic women collection."
+    },
+    {
+        "id": "3-piece-suit-69f2fed4f30ae",
+        "name": "3-piece suit",
+        "price": "3500",
+        "category": "Embroidery Suit",
+        "image": "public\\images\\image.1.jpeg",
+        "description": "Embroidery Suit by Chougtai Designer."
+    },
+    {
+        "id": "lawn-suit-69f3007fb4de1",
+        "name": "Lawn suit",
+        "price": "4000",
+        "category": "Embroidery Suit",
+        "image": "public/images/1777533055_image.1.jpeg",
+        "description": "Embroidery Suit by Chougtai Designer."
+    },
+    {
+        "id": "3-piece-suit-69f3218216e01",
+        "name": "3-piece suit",
+        "price": "4500",
+        "category": "Embroidery Suit",
+        "image": "public/images/1777541506_WhatsApp Image 2026-04-23 at 6.47.40 PM (2).jpeg",
+        "description": "Embroidery Suit by Chougtai Designer."
+    }
+]
